@@ -16,9 +16,9 @@ A good fight scene can send me down a rabbit hole. How does the game decide when
 
 ## 🧰 Anyway, what I use
 
-I’m just as happy messing around in **Blender** as I am writing code. I love how much you can change about a scene just by moving a light or playing with the camera angle.
+I usually reach for **Python**, **C++** or **C** ... and a little **C#**.
 
-When I’m coding, I usually reach for **Python** or **C++**. I write **C** for the little boards on my desk and dabble in **C#** here and there.
+I work with **OpenCV** and **MATLAB** for images and signals, sketch out circuits in **Multisim** and turn to **Blender** when I want to put a scene together in 3D.
 
 ## Two projects to try
 
