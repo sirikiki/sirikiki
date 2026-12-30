@@ -14,7 +14,7 @@ A good fight scene can send me down a rabbit hole. How does the game decide when
 
 📷 **Away from the screen**, I like taking my camera for a walk with no particular destination in mind. On weekends, you’ll often find me cycling around the hills with friends.
 
-## 🧰 What I use
+## 🧰 Anyway, what I use
 
 `Python`  `C`  `C++`  `OpenCV`  `NumPy`  `PySide6`  `MATLAB`  and a little `C#`
 
