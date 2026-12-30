@@ -1,4 +1,4 @@
-# Howdy, partner! 🤠
+# Howdy partner! 🤠
 
 I'm **Sirui Yang**. I study Intelligent Perception Engineering and sign my projects **Siri.y**.
 
