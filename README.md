@@ -18,7 +18,7 @@ A good fight scene can send me down a rabbit hole. How does the game decide when
 
 I usually reach for **Python**, **C++** or **C** ... and a little **C#**.
 
-I work with **OpenCV** and **MATLAB** for images and signals, sketch out circuits in **Multisim** and turn to **Blender** when I want to put a scene together in 3D.
+For most of the time, I work with **OpenCV** and **MATLAB** for images and signals, sketch out circuits in **Multisim** and turn to **SOLIDWORKS & Blender** when I want to put a scene together in 3D.
 
 ## Two projects to try
 
