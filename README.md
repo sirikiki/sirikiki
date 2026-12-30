@@ -8,7 +8,7 @@ If y’all came here to ask Siri to set a timer, y’all got the wrong one, mist
 
 🎮 **I make game mods.** I’ve built mods for *Grand Theft Auto IV*, *Grand Theft Auto V* and *Red Dead Redemption 2*. I like staging battles between NPCs, flying a free camera around to get the perfect shot and testing the weirdest “what if” ideas I can come up with.
 
-🎥 **I make videos, too.** I post on YouTube and Bilibili. My audience is small, but my pile of footage keeps growing. 😎 Give me a free evening and I’ll throw some game footage or clips from a day out into Premiere Pro, open a few photos in Photoshop and lose track of time tinkering with both.
+🎥 **I make videos, too.** I post on YouTube and Bilibili. My audience is small, but my pile of footage keeps growing😎. Give me a free evening and I’ll throw some game footage or clips from a day out into Premiere Pro, open a few photos in Photoshop and lose track of time tinkering with both.
 
 A good fight scene can send me down a rabbit hole. How does the game decide when a character takes a swing? How do the bones in the character’s rig move from one frame to the next? I like digging into the code and the animation timing to find out.
 
