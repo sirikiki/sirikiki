@@ -2,7 +2,7 @@
 
 I'm **Sirui Yang**. I study Intelligent Perception Engineering and sign my projects **Siri.y**.
 
-If you’re here to ask Siri to set a timer, you’ve got the wrong one. Try the cat in the sidebar. 🐈
+If yall here to ask Siri to set a timer, yall got the wrong one, mister. Them cats are in the sidebar. 🐈
 
 ## A little about me
 
