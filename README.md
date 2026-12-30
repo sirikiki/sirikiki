@@ -27,8 +27,6 @@ I write most of my code in **Python, C and C++**, with a little **C#** here and 
 | **On the bench** | A dual-channel oscilloscope, a MOSFET load switch and a breadboard |
 | **Making parts** | SOLIDWORKS and a 3D printer for custom mounts and enclosures |
 
-One of my favorite setups is a pair of Picos. One saves its settings to flash. The other gets to pull the plug halfway through. Then I see what survived.
-
 ## Two projects to try
 
 | [Stereo Motion Measurement](https://github.com/sirikiki/Stereo-Motion-Measurement) | [Trifilar Lab](https://github.com/sirikiki/TrifilarLab) |
