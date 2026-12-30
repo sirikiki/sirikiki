@@ -8,7 +8,9 @@ If you’re here to ask Siri to set a timer, you’ve got the wrong one. Try the
 
 🎮 **I make game mods.** I’ve built mods for *Grand Theft Auto IV* and *Red Dead Redemption 2* that let me stage battles between NPCs and move the camera freely. Half the fun is finding just the right angle for a screenshot.
 
-🎥 **I film the action.** I’m a small-time video creator on YouTube and Bilibili. A good fight scene can send me down a rabbit hole. How does the game decide when a character takes a swing? How do the bones in the character’s rig move from one frame to the next? I like digging into the code and the animation timing to find out.
+🎥 **I make videos, too.** I post on YouTube and Bilibili. My audience is small, but my pile of footage keeps growing. Give me a free evening and I’ll throw some game footage or clips from a day out into Premiere Pro, open a few photos in Photoshop and lose track of time tinkering with both.
+
+A good fight scene can send me down a rabbit hole. How does the game decide when a character takes a swing? How do the bones in the character’s rig move from one frame to the next? I like digging into the code and the animation timing to find out.
 
 📷 **Away from the screen**, I like taking my camera for a walk with no particular destination in mind. On weekends, you’ll often find me cycling around the hills with friends.
 
