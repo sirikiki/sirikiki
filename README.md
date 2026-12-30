@@ -18,14 +18,9 @@ A good fight scene can send me down a rabbit hole. How does the game decide when
 
 I write most of my code in **Python, C and C++**, with a little **C#** here and there.
 
-| What I’m tinkering with | What I reach for |
-| :--- | :--- |
-| **Computer vision** | OpenCV for stereo calibration and tracking, FoundationPose for 6D object pose estimation |
-| **Circuits & signals** | Multisim for circuit simulation, MATLAB for working with signals |
-| **Embedded systems** | Raspberry Pi Pico (RP2040) with the Pico SDK, ESP32-C3 with PlatformIO |
-| **Cameras & sensors** | Stereo and RGB-D cameras, the MPU6050 IMU and a good old checkerboard |
-| **On the bench** | A dual-channel oscilloscope, a MOSFET load switch and a breadboard |
-| **Making parts** | SOLIDWORKS and a 3D printer for custom mounts and enclosures |
+**Software** · OpenCV, MATLAB, Multisim, SOLIDWORKS  
+**Embedded** · Raspberry Pi Pico, ESP32-C3, Pico SDK, PlatformIO  
+**Hardware** · Cameras, motion sensors, oscilloscopes, 3D printers
 
 ## Two projects to try
 
