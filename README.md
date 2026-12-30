@@ -16,9 +16,18 @@ A good fight scene can send me down a rabbit hole. How does the game decide when
 
 ## 🧰 Anyway, what I use
 
-`Python`  `C`  `C++`  `OpenCV`  `NumPy`  `PySide6`  `MATLAB`  and a little `C#`
+I write most of my code in **Python, C and C++**, with a little **C#** here and there.
 
-On the hardware side, I work with the **RP2040** and **ESP32-C3**. I use **SOLIDWORKS** when I need to make a part of my own.
+| What I’m tinkering with | What I reach for |
+| :--- | :--- |
+| **Computer vision** | OpenCV for stereo calibration and tracking, FoundationPose for 6D object pose estimation |
+| **Circuits & signals** | Multisim for circuit simulation, MATLAB for working with signals |
+| **Embedded systems** | Raspberry Pi Pico (RP2040) with the Pico SDK, ESP32-C3 with PlatformIO |
+| **Cameras & sensors** | Stereo and RGB-D cameras, the MPU6050 IMU and a good old checkerboard |
+| **On the bench** | A dual-channel oscilloscope, a MOSFET load switch and a breadboard |
+| **Making parts** | SOLIDWORKS and a 3D printer for custom mounts and enclosures |
+
+One of my favorite setups is a pair of Picos. One saves its settings to flash. The other gets to pull the plug halfway through. Then I see what survived.
 
 ## Two projects to try
 
