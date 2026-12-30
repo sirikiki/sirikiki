@@ -24,7 +24,7 @@ For most of the time, I work with **OpenCV** and **MATLAB** for images and signa
 
 | [Stereo Motion Measurement](https://github.com/sirikiki/Stereo-Motion-Measurement) | [Trifilar Lab](https://github.com/sirikiki/TrifilarLab) |
 | :---: | :---: |
-| [![Stereo views and a reconstructed 3D trajectory](https://github.com/sirikiki/Stereo-Motion-Measurement/blob/main/docs/images/monitor.png?raw=true)](https://github.com/sirikiki/Stereo-Motion-Measurement) | [![Pendulum twist angle with selected peaks and troughs](https://github.com/sirikiki/TrifilarLab/blob/main/README-assets/selected-cycles.png?raw=true)](https://github.com/sirikiki/TrifilarLab#experimental-results) |
+| [![Stereo views and a reconstructed 3D trajectory](https://github.com/sirikiki/Stereo-Motion-Measurement/blob/main/docs/images/monitor.png?raw=true)](https://github.com/sirikiki/Stereo-Motion-Measurement) | [![Live ArUco detection and 3D disk view](https://github.com/sirikiki/TrifilarLab/blob/main/README-assets/main-interface.png?raw=true)](https://github.com/sirikiki/TrifilarLab) |
 | Live 3D motion tracking and replay | Moment of inertia from a pendulum’s motion |
 
 ### [Stereo Motion Measurement](https://github.com/sirikiki/Stereo-Motion-Measurement)
