@@ -6,9 +6,11 @@ If you’re here to ask Siri to set a timer, you’ve got the wrong one. Try the
 
 ## A little about me
 
-I like making things I can show a friend. My idea of a good demo is to hand someone a card with a dot on it and say, “Go ahead, write your name in the air.”
+🎮 **I make game mods.** I’ve built mods for *Grand Theft Auto IV* and *Red Dead Redemption 2* that let me stage battles between NPCs and move the camera freely. Half the fun is finding just the right angle for a screenshot.
 
-I have a soft spot for a good mystery, even when I’m the culprit. Once, I spent a while investigating a suspicious capacitor. Turns out I’d plugged a wire into the wrong hole.
+🎥 **I film the action.** I’m a small-time video creator on YouTube and Bilibili. A good fight scene can send me down a rabbit hole. How does the game decide when a character takes a swing? How do the bones in the character’s rig move from one frame to the next? I like digging into the code and the animation timing to find out.
+
+📷 **Away from the screen**, I like taking my camera for a walk with no particular destination in mind. On weekends, you’ll often find me cycling around the hills with friends.
 
 ## 🧰 What I use
 
@@ -25,7 +27,7 @@ On the hardware side, I work with the **RP2040** and **ESP32-C3**. I use **SOLID
 
 </details>
 
-## 🎬 Two projects to try
+## Two projects to try
 
 | [Stereo Motion Measurement](https://github.com/sirikiki/Stereo-Motion-Measurement) | [Trifilar Lab](https://github.com/sirikiki/TrifilarLab) |
 | :---: | :---: |
@@ -50,4 +52,4 @@ I led our team in building a tool that lets you replay each swing. We put three 
 
 ---
 
-Thanks for stopping by! If you try the tracker, I’d love to see what you draw. ✨
+Thanks for stopping by! If you’ve got a favorite photo spot in a game or out in the hills, I’d love to hear about it.
