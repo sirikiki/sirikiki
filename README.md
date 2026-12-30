@@ -16,11 +16,9 @@ A good fight scene can send me down a rabbit hole. How does the game decide when
 
 ## 🧰 Anyway, what I use
 
-I write most of my code in **Python, C and C++**, with a little **C#** here and there.
+I’m just as happy messing around in **Blender** as I am writing code. I love how much you can change about a scene just by moving a light or playing with the camera angle.
 
-**Software** · OpenCV, MATLAB, Multisim, SOLIDWORKS  
-**Embedded** · Raspberry Pi Pico, ESP32-C3, Pico SDK, PlatformIO  
-**Hardware** · Cameras, motion sensors, oscilloscopes, 3D printers
+When I’m coding, I usually reach for **Python** or **C++**. I write **C** for the little boards on my desk and dabble in **C#** here and there.
 
 ## Two projects to try
 
